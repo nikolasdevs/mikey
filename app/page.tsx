@@ -78,13 +78,13 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
                   href="/get-involved"
-                  className="px-8 py-4 bg-campaign-green text-white font-bold rounded-lg hover:bg-campaign-green-light transition-colors text-center text-lg"
+                  className="px-8 py-4 bg-campaign-green text-white font-bold rounded-lg hover:bg-campaign-green-light transition-colors text-center text-lg inline-flex items-center justify-center gap-3"
                 >
                   Join the Movement
                 </Link>
                 <Link
                   href="/get-involved#volunteer"
-                  className="px-8 py-4 bg-white text-campaign-blue font-bold rounded-lg hover:bg-gray-100 transition-colors text-center text-lg"
+                  className="px-8 py-4 bg-white text-campaign-blue font-bold rounded-lg hover:bg-gray-100 transition-colors text-center text-lg flex items-center justify-center gap-3"
                 >
                   Volunteer
                 </Link>
@@ -258,7 +258,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/get-involved"
-              className="px-10 py-4 bg-campaign-green text-white font-bold rounded-lg hover:bg-campaign-green-light transition-colors text-lg"
+              className="px-10 py-4 bg-campaign-green text-white font-bold rounded-lg hover:bg-campaign-green-light transition-colors text-lg inline-flex items-center justify-center gap-3"
             >
               Get Involved Today
             </Link>

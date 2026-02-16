@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Footer() {
@@ -104,10 +105,24 @@ export default function Footer() {
 
         {/* Social Media Links */}
         <div className="mt-8 pt-8 border-t border-blue-800">
-          <div className="flex flex-col md:flex-row justify-between items-center">
-            <p className="text-blue-100 text-sm mb-4 md:mb-0">
-              © {currentYear} Campaign 2026. All rights reserved.
-            </p>
+          <div className="flex flex-col md:flex-row justify-between items-center gap-6">
+            <div className="flex flex-col md:flex-row items-center gap-4">
+              <p className="text-blue-100 text-sm">
+                © {currentYear} Campaign 2026. All rights reserved.
+              </p>
+              <div className="flex items-center gap-3">
+                <Image
+                  src="/APC.jpg"
+                  alt="APC party logo"
+                  width={40}
+                  height={40}
+                  className="h-8 w-8 object-contain"
+                />
+                <p className="text-blue-100 text-xs">
+                  Proudly aligned with the All Progressives Congress (APC).
+                </p>
+              </div>
+            </div>
 
             <div className="flex space-x-6">
               <a

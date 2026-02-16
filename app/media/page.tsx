@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Media & Press - Campaign 2026 | Akure South/North",
@@ -318,7 +319,16 @@ export default function Media() {
                   key={index}
                   className="bg-white rounded-xl shadow-md hover:shadow-xl transition-shadow overflow-hidden border border-gray-200"
                 >
-                  <div className="aspect-[3/4] bg-gradient-to-br from-[var(--campaign-blue)] to-[var(--campaign-green)] flex items-center justify-center">
+                  <div className="aspect-[3/4] bg-gradient-to-br from-[var(--campaign-blue)] to-[var(--campaign-green)] flex items-center justify-center relative">
+                    <div className="absolute top-4 left-4 bg-white/90 rounded-md px-2 py-1">
+                      <Image
+                        src="/MikeyLogo.jpg"
+                        alt="Candidate campaign logo"
+                        width={84}
+                        height={28}
+                        className="h-6 w-auto object-contain"
+                      />
+                    </div>
                     <svg
                       className="w-20 h-20 text-white opacity-40"
                       fill="none"

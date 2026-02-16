@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -19,13 +20,19 @@ export default function Navigation() {
 
   return (
     <nav className="bg-white shadow-md fixed w-full top-0 z-50">
+      <div className="apc-stripe" aria-hidden="true" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo/Name */}
           <Link href="/" className="flex items-center">
-            <span className="text-xl md:text-2xl font-bold text-[var(--campaign-blue)]">
-              Campaign 2026
-            </span>
+            <Image
+              src="/MikeyLogo.jpg"
+              alt="Candidate campaign logo"
+              width={240}
+              height={120}
+              className="h-10 w-auto object-contain"
+              priority
+            />
           </Link>
 
           {/* Desktop Navigation */}
@@ -42,13 +49,32 @@ export default function Navigation() {
           </div>
 
           {/* CTA Button - Desktop */}
-          <div className="hidden md:block">
+          <div className="hidden md:flex items-center gap-4">
             <Link
               href="/get-involved"
               className="px-4 py-2 bg-[var(--campaign-green)] text-white font-semibold rounded-lg hover:bg-[var(--campaign-green-light)] transition-colors"
             >
               Join Us
             </Link>
+            <div className="flex items-center rounded-md bg-white/80 px-2 py-1">
+              <Image
+                src="/APC.jpg"
+                alt="APC party logo"
+                width={40}
+                height={40}
+                className="h-8 w-8 object-contain"
+              />
+            </div>
+          </div>
+
+          <div className="md:hidden flex items-center mr-2">
+            <Image
+              src="/APC.jpg"
+              alt="APC party logo"
+              width={32}
+              height={32}
+              className="h-7 w-7 object-contain"
+            />
           </div>
 
           {/* Mobile menu button */}

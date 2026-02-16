@@ -10,6 +10,9 @@
   --campaign-green-light: #10b981;
   --campaign-gold: #f59e0b;
   --campaign-gray: #6b7280;
+  /* APC Palette */
+  --apc-green: #128a38;
+  --apc-blue: #1f4aa5;
 }
 
 @theme inline {
@@ -43,6 +46,16 @@ body {
     135deg,
     var(--campaign-blue) 0%,
     var(--campaign-blue-light) 100%
+  );
+}
+
+.apc-stripe {
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--apc-green) 0%,
+    #ffffff 50%,
+    var(--apc-blue) 100%
   );
 }
 
