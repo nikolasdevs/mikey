@@ -33,6 +33,7 @@ export default function Navigation() {
               className="h-10 w-auto object-contain"
               priority
             />
+            <p className="ml-2 text-xl font-bold text-gray-900">Mikey</p>
           </Link>
 
           {/* Desktop Navigation */}
