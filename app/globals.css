@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  /* Campaign Brand Colors */
+  --campaign-blue: #1e3a8a; /* Deep Blue - trust & leadership */
+  --campaign-blue-light: #3b82f6;
+  --campaign-green: #059669; /* Emerald Green - growth & development */
+  --campaign-green-light: #10b981;
+  --campaign-gold: #f59e0b;
+  --campaign-gray: #6b7280;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Campaign Colors */
+  --color-campaign-blue: var(--campaign-blue);
+  --color-campaign-blue-light: var(--campaign-blue-light);
+  --color-campaign-green: var(--campaign-green);
+  --color-campaign-green-light: var(--campaign-green-light);
+  --color-campaign-gold: var(--campaign-gold);
+  --color-campaign-gray: var(--campaign-gray);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family:
+    var(--font-geist-sans),
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+/* Campaign Specific Styles */
+.hero-gradient {
+  background: linear-gradient(
+    135deg,
+    var(--campaign-blue) 0%,
+    var(--campaign-blue-light) 100%
+  );
+}
+
+.section-padding {
+  padding: 4rem 1rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding: 6rem 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-padding {
+    padding: 8rem 4rem;
+  }
+}
